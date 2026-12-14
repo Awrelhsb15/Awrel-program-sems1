@@ -30,7 +30,7 @@ void tampilkanDaftarequest()
 {
     cout << "==== DAFTAR REQUEST ====" << endl;
 
-    if (jumlahRequest == 0);
+    if (jumlahRequest == 0)
     {
         cout << "Belum ada request." << endl;
     }
